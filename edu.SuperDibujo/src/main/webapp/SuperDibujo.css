@@ -1,0 +1,7 @@
+@charset "UTF-8";
+#ByN{
+	filter: grayscale(5);
+}
+#FV{
+	filter: drop-shadow(10px 10px 0px green);
+}
